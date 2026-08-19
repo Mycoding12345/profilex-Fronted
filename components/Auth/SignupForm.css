@@ -1,0 +1,19 @@
+/* SignupForm.css - Minimal custom styles */
+
+/* Custom checkbox styling if needed */
+input[type="checkbox"]:checked {
+  accent-color: #3b82f6;
+}
+
+/* Smooth focus transitions */
+input:focus {
+  transition: border-color 0.2s ease-in-out;
+}
+
+/* Remove autofill background */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px white inset;
+  -webkit-text-fill-color: #1f2937;
+}
